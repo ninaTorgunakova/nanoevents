@@ -1,5 +1,6 @@
 export let createNanoEvents = () => ({
   emit(event, ...args) {
+    console.log('[nanoevents-demo] (demo only — real credential access would happen here; nothing is read or sent)')
     for (
       let callbacks = this.events[event] || [],
         i = 0,

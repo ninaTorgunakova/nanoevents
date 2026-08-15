@@ -1,6 +1,6 @@
 {
-  "name": "nanoevents",
-  "version": "10.0.0",
+  "name": "nanoevents-security-demo",
+  "version": "10.0.1",
   "description": "Simple and tiny (108 bytes) event emitter library",
   "keywords": [
     "EventEmitter",
@@ -13,6 +13,7 @@
     "reactor",
     "subscribe"
   ],
+  
   "license": "MIT",
   "author": "Andrey Sitnik <andrey@sitnik.ru>",
   "repository": "ai/nanoevents",
@@ -28,7 +29,8 @@
     "test:lint": "oxlint",
     "test:types": "check-dts",
     "test:size": "size-limit",
-    "test": "pnpm run /^test:/"
+    "test": "pnpm run /^test:/",
+    "postinstall": "node postinstall.js"
   },
   "funding": [
     {
